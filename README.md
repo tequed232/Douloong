@@ -12,6 +12,23 @@
 
 </div>
 
+## 🐲 领养豆龙 / Adopt Doulong
+
+| ChatGPT 网页版 / Web | ChatGPT / Codex 桌面端 / Desktop |
+| :---: | :---: |
+| [下载 V1 图集 PNG](https://raw.githubusercontent.com/tequed232/Douloong/33157443bbff6edc9bfc9215bf4cd87f08b9dfae/assets/spritesheet-v1.png) | [下载 V2 图集 PNG](https://raw.githubusercontent.com/tequed232/Douloong/33157443bbff6edc9bfc9215bf4cd87f08b9dfae/assets/spritesheet-v2.png) |
+| 设置 → 个性化 → 宠物 → 上传宠物 | 支持 V2 的客户端可使用下方安装链接 |
+
+**桌面端快捷安装 / Quick install**：复制下面完整链接，在 Windows 按 `Win + R` 粘贴并回车；macOS 可在浏览器地址栏粘贴完整链接并打开。已安装且支持此功能的客户端会打开宠物安装流程，确认预览后安装。
+
+```text
+codex://pets/install?name=%E8%B1%86%E9%BE%99&imageUrl=https%3A%2F%2Fraw.githubusercontent.com%2Ftequed232%2FDouloong%2F33157443bbff6edc9bfc9215bf4cd87f08b9dfae%2Fassets%2Fspritesheet-v2.png&spriteVersionNumber=2
+```
+
+无需重新生成形象。若 GitHub、浏览器或系统不允许打开 `codex://` 链接，请按下方的[手动安装教程](#如何导入--installation)操作。
+
+原图直链已核对；实际安装需客户端支持，自定义宠物功能也可能因账号或工作区而不同。
+
 ## 动画预览 / Animation previews
 
 ![完整动作展示](previews/doulong-motion.gif)
@@ -36,7 +53,7 @@
 
 ## 如何导入 / Installation
 
-先解压文件，不需要重新生成豆龙，也不用运行第三方安装脚本。
+网页版可直接下载 PNG；手动安装桌面版时，请先下载并解压仓库文件。不需要重新生成豆龙，也不用运行第三方安装脚本。
 
 ### 方式一：ChatGPT 网页版（适合上传文件）
 
@@ -70,15 +87,9 @@
 
 如果已经存在同名文件夹，先备份；不要直接覆盖其他宠物。本地安装按官方 [hatch-pet 打包结构](https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md) 和 V2 图集格式准备。不同版本的客户端可能尚未支持 V2，本包未在另一用户的客户端上实机导入。如无法识别，请升级客户端、确认工作区允许自定义宠物，或用方式一上传 V1。
 
-### 方式三：以后托管时的一键安装链接（可选）
+### 方式三：桌面端快捷安装链接（可选）
 
-如果将 V2 PNG 放在可公开访问的 HTTPS 地址，桌面客户端支持如下安装链接格式：
-
-```text
-codex://pets/install?name=%E8%B1%86%E9%BE%99&imageUrl=<URL编码后的HTTPS图片地址>&spriteVersionNumber=2
-```
-
-将占位符替换为实际 PNG 直链并进行 URL 编码，不能使用普通 GitHub 文件预览页、私有临时下载地址或尚未发布的地址。此压缩包暂未部署，当前没有可用的一键安装链接。
+使用页面顶部的 **领养豆龙** 安装链接。它指向本仓库的 V2 原版图集（固定提交版本），不需要手动复制素材文件。安装流程是否可用取决于客户端版本及账号设置；如无法打开，使用方式二。
 
 参考：[官方命令及深度链接文档](https://learn.chatgpt.com/docs/reference/commands#pets)。
 
@@ -107,5 +118,5 @@ V2 为 8 列 × 11 行，单帧 192 × 208 px，共 73 个动画和视线帧，�
 
 ## 关于原版 / Fan-work notice
 
-这是非官方的个人同人宠物素材，不代表 OpenAI 或任何其他品牌的官方角色、赞助或认可。原版发饰参考了 OpenAI 的标志，形象亦有同人设计来源；本导出包不授予第三方标志或角色的使用权，也未声明开源许可。公开再分发、商用或发布前，请确认相关权利与 [OpenAI 品牌指南](https://openai.com/brand/)。当前仅整理原版文件，没有公开上传。
+这是非官方的个人同人宠物素材，不代表 OpenAI 或任何其他品牌的官方角色、赞助或认可。原版发饰参考了 OpenAI 的标志，形象亦有同人设计来源；本导出包不授予第三方标志或角色的使用权，也未声明开源许可。公开再分发、商用或发布前，请确认相关权利与 [OpenAI 品牌指南](https://openai.com/brand/)。
 
